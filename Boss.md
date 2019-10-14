@@ -1,5 +1,3 @@
-# **Boss**
-
 | Name | | Health | Attack move | Appearance | How to defeat |
 | --- | ------ | --- | --- | --- | --- |
 | Spartak | ![](https://github.com/terpos/Asteray/blob/Source_Code/hubble/Spartak.png) | 5 | Energy Ball, Diamond Shot | Earth and Asteroid Belt | Shoot the energy ball to redirect to Spartak or shoot Haych weapon to Spartak |
