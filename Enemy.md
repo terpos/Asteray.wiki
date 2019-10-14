@@ -2,7 +2,7 @@
 
 ### **Earth**
 
-| Enemy's Name  | Pics | Health | Weapon Used | Caution |
+| Name  | Pics | Health | Weapon Used | Caution |
 | ------------- | ------------- | ----------- | ----------- | ----------- |
 | Kamekoset | ![](https://github.com/terpos/Asteray/blob/Source_Code/hubble/Kamekoset.png) | 1 | None | None |
 | Earth's Police | ![](https://github.com/terpos/Asteray/blob/Source_Code/hubble/E_police.png) | 3 | ![](https://github.com/terpos/Asteray/blob/Source_Code/hubble/lazervert.png)  ![](https://github.com/terpos/Asteray/blob/Source_Code/hubble/lazervert.png) | None |
@@ -11,7 +11,7 @@
 
 ### **Mars**
 
-| Enemy's Name  | Pics | Health | Weapon Used | Caution |
+| Name  | Pics | Health | Weapon Used | Caution |
 | ------------- | ------------- | ----------- | ----------- | ----------- |
 | Blobby | ![](https://github.com/terpos/Asteray/blob/Source_Code/hubble/blobby.png) | 8 | ![](https://github.com/terpos/Asteray/blob/Source_Code/hubble/Blobby_weapon.png) | Player gets poisoned when hit by Blobby's bullet and gets stunned when collided with Blobby |
 | Mar's Police | ![](https://github.com/terpos/Asteray/blob/Source_Code/hubble/m_police.png) | 6 | ![](https://github.com/terpos/Asteray/blob/Source_Code/hubble/Mpolice_Weapon.png) | Player gets stunned if collided and gets poisoned if collided with the bullet |
@@ -21,13 +21,13 @@
 
 ### **Asteroid Belt**
 
-| Enemy's Name  | Pics | Health | Weapon Used | Caution |
+| Name  | Pics | Health | Weapon Used | Caution |
 | ------------- | ------------- | ----------- | ----------- | ----------- |
 | Asterix | ![](https://github.com/terpos/Asteray/blob/Source_Code/hubble/Asterix.png) | 10 | ![](https://github.com/terpos/Asteray/blob/Source_Code/hubble/asterix_weapon.png) | Player gets weapon disabled when collided with Asterix |
 | Jupiball | ![](https://github.com/terpos/Asteray/blob/Source_Code/hubble/jupiball.png) | 8 | ![](https://github.com/terpos/Asteray/blob/Source_Code/hubble/Satusphere_Jupiball_weapon.png) | If the player were to go near Jupiball, the player would get sucked into Jupiball | 
 
 ### **Saturn**
 
-| Enemy's Name  | Pics | Health | Weapon Used | Caution |
+| Name  | Pics | Health | Weapon Used | Caution |
 | ------------- | ------------- | ----------- | ----------- | ----------- |
 | Jupiball | ![](https://github.com/terpos/Asteray/blob/Source_Code/hubble/satusphere.png) | 8 | ![](https://github.com/terpos/Asteray/blob/Source_Code/hubble/Satusphere_Jupiball_weapon.png) | If the player were to go near Satusphere, the player would get sucked into Satusphere | 
