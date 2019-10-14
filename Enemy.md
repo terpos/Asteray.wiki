@@ -1,5 +1,3 @@
-# **Enemy**
-
 ### **Earth**
 
 | Name  | Pics | Health | Weapon Used | Caution |
