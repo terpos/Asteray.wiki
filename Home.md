@@ -1,3 +1,5 @@
+![](https://github.com/terpos/Asteray/blob/Masters/Asteray%20Splash%20Screen.png)
+
 # **Overview**
 Asteray was released on September 6, 2019. This game was created by Terpos with George Ebeid as the director/producer of the game. 
 
